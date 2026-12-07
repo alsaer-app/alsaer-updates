@@ -38,9 +38,28 @@
 ## لقطات من التطبيق
 
 <p align="center">
-  <img src="docs/shots/mushaf.png" width="44%" alt="المصحف">
-  <img src="docs/shots/adhkar.png" width="44%" alt="الأذكار">
-  <img src="docs/shots/settings.png" width="44%" alt="الإعدادات">
+  <img src="docs/shots/home.jpg" width="31%" alt="الرئيسية"><br>
+  <sub><b>الرئيسية</b> — مواقيت اليوم ومتابعة الورد</sub>
+</p>
+
+<p align="center">
+  <img src="docs/shots/mushaf.jpg" width="31%" alt="المصحف">
+  <img src="docs/shots/adhkar.jpg" width="31%" alt="الأذكار">
+  <img src="docs/shots/tasbih.jpg" width="31%" alt="المسبحة">
+</p>
+<p align="center">
+  <sub><b>المصحف</b> — حفص وورش مع التفسير</sub> &nbsp;&nbsp;
+  <sub><b>الأذكار</b> — حصن المسلم بعدّاد</sub> &nbsp;&nbsp;
+  <sub><b>المسبحة</b> — عدّاد التسبيح</sub>
+</p>
+
+<p align="center">
+  <img src="docs/shots/asma.jpg" width="31%" alt="أسماء الله الحسنى">
+  <img src="docs/shots/settings.jpg" width="31%" alt="الإعدادات">
+</p>
+<p align="center">
+  <sub><b>أسماء الله الحسنى</b> — ٩٩ اسمًا مع الحفظ</sub> &nbsp;&nbsp;
+  <sub><b>الإعدادات</b> — المظهر والقفل والنسخ الاحتياطي</sub>
 </p>
 
 ## ما في التطبيق
