@@ -16,10 +16,10 @@
 
 ## التحميل
 
-آخر نسخة: **2.0.5** (versionCode 10223)
+آخر نسخة: **2.0.7** (versionCode 10226)
 
-- **[⬇ تحميل Alsaer-v2.0.5.apk](https://github.com/alsaer-app/alsaer-updates/releases/latest)**
-- الحجم: 16,073,856 بايت
+- **[⬇ تحميل Alsaer-v2.0.7.apk](https://github.com/alsaer-app/alsaer-updates/releases/latest)**
+- الحجم: 16,078,368 بايت
 - SHA-256: `199804284e685f74efbe05858d3fd233652a3a06de2848b4649b47c975f7a9ee`
 - أقل إصدار أندرويد مدعوم: **7.0 (API 24)**
 
@@ -27,7 +27,7 @@
 
 ## طريقة التثبيت
 
-1. افتح صفحة الإصدارات واضغط على ملف `Alsaer-v2.0.5.apk` لتنزيله.
+1. افتح صفحة الإصدارات واضغط على ملف `Alsaer-v2.0.7.apk` لتنزيله.
 2. لو المتصفح سأل «تنزيل على أي حال» اضغط تنزيل، لأن أندرويد بيحذّر من أي ملف APK مش من المتجر.
 3. افتح الملف من مجلد التنزيلات.
 4. لو ظهرت رسالة «التثبيت من مصادر غير معروفة»، اسمح للمتصفح أو مدير الملفات بالتثبيت مرة واحدة.
@@ -70,7 +70,7 @@
 
 **Alsaer** (السائر إلى الله) is a free, non-commercial Arabic Android app for daily worship: the full Quran with tajweed, prayer times and reminders, adhkar, fatwas and hadith, audio (radio, reciters, podcast) and self-tracking. No ads, no analytics, no account.
 
-- **Download:** [latest APK](https://github.com/alsaer-app/alsaer-updates/releases/latest) (version 2.0.5, 16,073,856 bytes, SHA-256 `199804284e685f74efbe05858d3fd233652a3a06de2848b4649b47c975f7a9ee`)
+- **Download:** [latest APK](https://github.com/alsaer-app/alsaer-updates/releases/latest) (version 2.0.7, 16,078,368 bytes, SHA-256 `18c47dbae774152db581cf971e3c2b257aadd5231558b24c5a0af956aaf2d79c`)
 - **Requires:** Android 7.0 (API 24) or newer
 - **Not on Google Play.** Install the APK directly: download it, open it, and allow installs from your browser or file manager when Android asks.
 - **Privacy:** [policy](https://alsaer-app.github.io/alsaer-updates/privacy.html) — no server, no tracking, data stays on your device.
