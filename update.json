@@ -1,5 +1,10 @@
 {
   "appId": "com.ahmedalajmi.alsaer",
-  "published": false,
-  "notes": "لا يوجد إصدار منشور على قناة التحديث العامة بعد."
+  "published": true,
+  "notes": "إعادة بناء شاشة النسخ الاحتياطي، وسطر آخر رفع لا يتقدّم إلا بعد تأكيد الرفع، وبريد كامل بأرقام لاتينية، وورقة استعادة بمصدرين.",
+  "versionName": "2.0.5",
+  "versionCode": 10215,
+  "apkUrl": "https://github.com/alsaer-app/alsaer-updates/releases/download/v2.0.5/Alsaer-v2.0.5.apk",
+  "sizeBytes": 16070416,
+  "sha256": "05558c56ff2fa8ee75d866835c7396616f41126935dde0ab3a785cda61cf1978"
 }
