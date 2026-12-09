@@ -18,6 +18,20 @@ README = os.path.join(ROOT, "README.md")
 SITE = os.path.join(ROOT, "index.html")
 REPO = "alsaer-app/alsaer-updates"
 
+# بصمة شهادة التوقيع — متحسوبة من الـAPK المنشور نفسه (certificate DER من كتلة توقيع v2)،
+# مش من الذاكرة، وثابتة على كل إصدارات 2.0.x. مش سر: البصمة دي جوه كل نسخة من التطبيق.
+CERT_SHA256 = "647b477f5e19a79ec542b70d12476a166f3bf262ae7b5c2b1602bcc58a1c85e0"
+CERT_SHA1 = "093b2963f1a7b3def4a6300a47a72f8f02110860"
+
+
+def check_certs():
+    """يتأكد إن بصمة الشهادة مكتوبة زي ما هي في الملفين — عشان ما يحصلش انحراف بين README والصفحة."""
+    for path in (README, SITE):
+        text = open(path, encoding="utf-8").read()
+        for label, val in (("SHA-256", CERT_SHA256), ("SHA-1", CERT_SHA1)):
+            if val not in text:
+                sys.exit("sync_version: بصمة شهادة التوقيع %s ناقصة من %s" % (label, os.path.basename(path)))
+
 
 def verify_release(data):
     """يقارن update.json بالإصدار المنشور فعلًا: نفس الـtag، ونفس اسم الملف وحجمه وبصمته."""
@@ -87,6 +101,8 @@ def main():
         sys.exit("sync_version: sha256 في update.json مش 64 حرف hex")
     if not re.fullmatch(r"Alsaer-v[0-9.]+\.apk", apk):
         sys.exit("sync_version: اسم ملف الـAPK غير متوقّع: %r" % apk)
+
+    check_certs()
 
     if "--verify-release" in sys.argv[1:]:
         bad = verify_release(data)
