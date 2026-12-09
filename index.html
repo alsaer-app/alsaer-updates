@@ -29,7 +29,7 @@ SHA-256: <code><!--SHA-->4b06d0d4971bdecd24cb2d7551019571f6552ff045218aa7568e5e7
 <code class="cmd">sha256sum <!--APK-->Alsaer-v2.0.9.apk<!--/APK--></code>
 <p>على ويندوز من PowerShell:</p>
 <code class="cmd">Get-FileHash .\<!--APK-->Alsaer-v2.0.9.apk<!--/APK--> -Algorithm SHA256</code>
-<p>ثم تأكد من شهادة التوقيع من Android SDK build-tools:</p>
+<p>ثم تأكد من شهادة التوقيع بـ apksigner:</p>
 <code class="cmd">apksigner verify --print-certs <!--APK-->Alsaer-v2.0.9.apk<!--/APK--></code>
 <p>والسطر <code>Signer #1 certificate SHA-256 digest</code> لازم يساوي بصمة الشهادة فوق. وأندرويد نفسه بيرفض تثبيت أي تحديث موقّع بمفتاح مختلف عن النسخة المثبّتة.</p>
 </div>
