@@ -3,7 +3,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>السائر إلى الله — تحميل التطبيق</title>
 <meta name="description" content="تطبيق أندرويد عربي مجاني للعبادة اليومية: المصحف ومواقيت الصلاة والأذكار والفتاوى والأحاديث ومتابعة العادات.">
-<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:0 auto;padding:16px;line-height:1.7;color:#222}h1,h2{color:#1b5e4a}a{color:#1b5e4a}.btn{display:inline-block;background:#1b5e4a;color:#fff;padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:700}.box{border-top:1px solid #ddd;margin-top:24px;padding-top:8px}code{word-break:break-all;font-size:13px}.shots{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:0;padding:0;list-style:none}.shots li{width:31%;min-width:150px;text-align:center}.shots img{width:100%;border:1px solid #ddd;border-radius:8px}.shots span{display:block;font-size:13px;color:#555}footer{border-top:1px solid #ddd;margin-top:32px;padding-top:8px;font-size:14px;color:#555}</style>
+<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:0 auto;padding:16px;line-height:1.7;color:#222}h1,h2{color:#1b5e4a}a{color:#1b5e4a}.btn{display:inline-block;background:#1b5e4a;color:#fff;padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:700}.box{border-top:1px solid #ddd;margin-top:24px;padding-top:8px}code{word-break:break-all;font-size:13px}.shots{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:0;padding:0;list-style:none}.shots li{width:31%;min-width:150px;text-align:center}.shots img{width:100%;border:1px solid #ddd;border-radius:8px}.shots span{display:block;font-size:13px;color:#555}body{overflow-wrap:anywhere}.cmd{display:block;direction:ltr;text-align:left;background:#f4f4f4;border-radius:6px;padding:8px 10px;margin:0 0 10px;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-all}footer{border-top:1px solid #ddd;margin-top:32px;padding-top:8px;font-size:14px;color:#555}</style>
 </head><body>
 <h1>السائر إلى الله</h1>
 <p>تطبيق أندرويد عربي مجاني للعبادة اليومية: المصحف كاملًا، ومواقيت الصلاة، والأذكار، والفتاوى والأحاديث، ومتابعة العادات والصيام. يعمل بلا حساب، وبلا إعلانات ولا تتبع.</p>
@@ -19,14 +19,19 @@ SHA-256: <code><!--SHA-->4b06d0d4971bdecd24cb2d7551019571f6552ff045218aa7568e5e7
 
 <div class="box">
 <h2>التحقق من الملف والتوقيع</h2>
-<p>بصمة الملف (SHA-256):<br><code><!--SHA-->4b06d0d4971bdecd24cb2d7551019571f6552ff045218aa7568e5e7dcd0a8855<!--/SHA--></code></p>
-<p>بصمة شهادة التوقيع — SHA-256:<br><code>647b477f5e19a79ec542b70d12476a166f3bf262ae7b5c2b1602bcc58a1c85e0</code><br>SHA-1: <code>093b2963f1a7b3def4a6300a47a72f8f02110860</code></p>
-<p>بعد التنزيل قارن بصمة الملف:<br>
-<code>sha256sum <!--APK-->Alsaer-v2.0.9.apk<!--/APK--></code> (ماك أو لينكس أو Termux)<br>
-<code>Get-FileHash .\<!--APK-->Alsaer-v2.0.9.apk<!--/APK--> -Algorithm SHA256</code> (ويندوز PowerShell)</p>
-<p>ثم تأكد من الشهادة:<br>
-<code>apksigner verify --print-certs <!--APK-->Alsaer-v2.0.9.apk<!--/APK--></code><br>
-والسطر <code>Signer #1 certificate SHA-256 digest</code> لازم يساوي بصمة الشهادة فوق. وأندرويد نفسه بيرفض تثبيت أي تحديث موقّع بمفتاح مختلف عن النسخة المثبّتة.</p>
+<p>بصمة الملف (SHA-256):</p>
+<code class="cmd"><!--SHA-->4b06d0d4971bdecd24cb2d7551019571f6552ff045218aa7568e5e7dcd0a8855<!--/SHA--></code>
+<p>بصمة شهادة التوقيع — SHA-256:</p>
+<code class="cmd">647b477f5e19a79ec542b70d12476a166f3bf262ae7b5c2b1602bcc58a1c85e0</code>
+<p>بصمة شهادة التوقيع — SHA-1:</p>
+<code class="cmd">093b2963f1a7b3def4a6300a47a72f8f02110860</code>
+<p>بعد التنزيل قارن بصمة الملف (ماك أو لينكس أو Termux):</p>
+<code class="cmd">sha256sum <!--APK-->Alsaer-v2.0.9.apk<!--/APK--></code>
+<p>ويندوز (PowerShell):</p>
+<code class="cmd">Get-FileHash .\<!--APK-->Alsaer-v2.0.9.apk<!--/APK--> -Algorithm SHA256</code>
+<p>ثم تأكد من الشهادة (من Android SDK build-tools):</p>
+<code class="cmd">apksigner verify --print-certs <!--APK-->Alsaer-v2.0.9.apk<!--/APK--></code>
+<p>والسطر <code>Signer #1 certificate SHA-256 digest</code> لازم يساوي بصمة الشهادة فوق. وأندرويد نفسه بيرفض تثبيت أي تحديث موقّع بمفتاح مختلف عن النسخة المثبّتة.</p>
 </div>
 
 <div class="box">
