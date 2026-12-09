@@ -1,0 +1,26 @@
+name: README مطابق للإصدار
+
+# أرقام README (النسخة وversionCode والحجم والـsha256) مصدرها update.json.
+# الخطوة دي بتفشل لو حد حدّث update.json ونسي README، زي ما حصل وREADME فضل 2.0.8 والمنشور 2.0.9.
+
+on:
+  push:
+    branches: [main]
+    paths: [README.md, update.json, tools/sync_readme.py, .github/workflows/readme-sync.yml]
+  pull_request:
+    paths: [README.md, update.json]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: تحقّق أن README مولّد من update.json
+        run: python3 tools/sync_readme.py --check

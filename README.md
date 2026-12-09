@@ -16,18 +16,18 @@
 
 ## التحميل
 
-آخر نسخة: **2.0.8** (versionCode 10227)
+آخر نسخة: **2.0.9** (versionCode 10234)
 
-- **[⬇ تحميل Alsaer-v2.0.8.apk](https://github.com/alsaer-app/alsaer-updates/releases/latest)**
-- الحجم: 16,080,956 بايت
-- SHA-256: `b6d3593be93bfa3d83d00a2821dea60852d1bc51e8ff2ccc0f8dfb5a75139f61`
+- **[⬇ تحميل Alsaer-v2.0.9.apk](https://github.com/alsaer-app/alsaer-updates/releases/latest)**
+- الحجم: 16,409,504 بايت
+- SHA-256: `4b06d0d4971bdecd24cb2d7551019571f6552ff045218aa7568e5e7dcd0a8855`
 - أقل إصدار أندرويد مدعوم: **7.0 (API 24)**
 
 التطبيق مش منشور على Google Play، والتنزيل مباشر من هنا. الإصدارات الأقدم موجودة في [سجل الإصدارات](https://github.com/alsaer-app/alsaer-updates/releases) للرجوع فقط؛ استخدم دائمًا آخر نسخة.
 
 ## طريقة التثبيت
 
-1. افتح صفحة الإصدارات واضغط على ملف `Alsaer-v2.0.8.apk` لتنزيله.
+1. افتح صفحة الإصدارات واضغط على ملف `Alsaer-v2.0.9.apk` لتنزيله.
 2. لو المتصفح سأل «تنزيل على أي حال» اضغط تنزيل، لأن أندرويد بيحذّر من أي ملف APK مش من المتجر.
 3. افتح الملف من مجلد التنزيلات.
 4. لو ظهرت رسالة «التثبيت من مصادر غير معروفة»، اسمح للمتصفح أو مدير الملفات بالتثبيت مرة واحدة.
@@ -89,7 +89,7 @@
 
 **Alsaer** (السائر إلى الله) is a free, non-commercial Arabic Android app for daily worship: the full Quran with tajweed, prayer times and reminders, adhkar, fatwas and hadith, audio (radio, reciters, podcast) and self-tracking. No ads, no analytics, no account.
 
-- **Download:** [latest APK](https://github.com/alsaer-app/alsaer-updates/releases/latest) (version 2.0.8, 16,080,956 bytes, SHA-256 `b6d3593be93bfa3d83d00a2821dea60852d1bc51e8ff2ccc0f8dfb5a75139f61`)
+- **Download:** [latest APK](https://github.com/alsaer-app/alsaer-updates/releases/latest) (version 2.0.9, 16,409,504 bytes, SHA-256 `4b06d0d4971bdecd24cb2d7551019571f6552ff045218aa7568e5e7dcd0a8855`)
 - **Requires:** Android 7.0 (API 24) or newer
 - **Not on Google Play.** Install the APK directly: download it, open it, and allow installs from your browser or file manager when Android asks.
 - **Privacy:** [policy](https://alsaer-app.github.io/alsaer-updates/privacy.html) — no server, no tracking, data stays on your device.
