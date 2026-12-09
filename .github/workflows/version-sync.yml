@@ -1,0 +1,26 @@
+name: أرقام الإصدار مطابقة
+
+# أرقام README وindex.html (النسخة وversionCode والحجم والـsha256 واسم الملف) مصدرها update.json.
+# الخطوة دي بتفشل لو حد حدّث update.json ونسي ملفًا من الاتنين، زي ما حصل وREADME فضل 2.0.8 والمنشور 2.0.9.
+
+on:
+  push:
+    branches: [main]
+    paths: [README.md, index.html, update.json, tools/sync_version.py, .github/workflows/version-sync.yml]
+  pull_request:
+    paths: [README.md, index.html, update.json]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: تحقّق أن أرقام README وindex.html مولّدة من update.json
+        run: python3 tools/sync_version.py --check

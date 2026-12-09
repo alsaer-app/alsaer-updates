@@ -23,6 +23,8 @@
 - SHA-256: `4b06d0d4971bdecd24cb2d7551019571f6552ff045218aa7568e5e7dcd0a8855`
 - أقل إصدار أندرويد مدعوم: **7.0 (API 24)**
 
+- صفحة التطبيق: https://alsaer-app.github.io/alsaer-updates/
+
 التطبيق مش منشور على Google Play، والتنزيل مباشر من هنا. الإصدارات الأقدم موجودة في [سجل الإصدارات](https://github.com/alsaer-app/alsaer-updates/releases) للرجوع فقط؛ استخدم دائمًا آخر نسخة.
 
 ## طريقة التثبيت
@@ -37,29 +39,54 @@
 
 ## لقطات من التطبيق
 
+الصور من إصدار 2.0.9، بمقاس شاشة 412×915، بلا أي تعديل.
+
+### الوضع الفاتح
+
 <p align="center">
-  <img src="docs/shots/home.jpg" width="31%" alt="الرئيسية"><br>
-  <sub><b>الرئيسية</b> — مواقيت اليوم ومتابعة الورد</sub>
+  <img src="docs/shots/light-home.png" width="31%" alt="الرئيسية">
+  <img src="docs/shots/light-prayers.png" width="31%" alt="الصلاة">
+  <img src="docs/shots/light-quran.png" width="31%" alt="القرآن">
+</p>
+<p align="center">
+  <sub><b>الرئيسية</b> — الترحيب والتاريخ الهجري وقوس الصلوات الخمس، ثم آية اليوم وذكر الوقت</sub><br>
+  <sub><b>الصلاة</b> — مواقيت المدينة والعدّ التنازلي للصلاة التالية وسجل اليوم</sub><br>
+  <sub><b>القرآن</b> — الورد اليومي ورواية حفص أو ورش وموعد انتهاء الختمة</sub>
 </p>
 
 <p align="center">
-  <img src="docs/shots/mushaf.jpg" width="31%" alt="المصحف">
-  <img src="docs/shots/adhkar.jpg" width="31%" alt="الأذكار">
-  <img src="docs/shots/tasbih.jpg" width="31%" alt="المسبحة">
+  <img src="docs/shots/light-reader.png" width="31%" alt="قارئ المصحف">
+  <img src="docs/shots/light-library.png" width="31%" alt="المكتبة">
+  <img src="docs/shots/light-me.png" width="31%" alt="أنا">
 </p>
 <p align="center">
-  <sub><b>المصحف</b> — حفص وورش مع التفسير</sub> &nbsp;&nbsp;
-  <sub><b>الأذكار</b> — حصن المسلم بعدّاد</sub> &nbsp;&nbsp;
-  <sub><b>المسبحة</b> — عدّاد التسبيح</sub>
+  <sub><b>قارئ المصحف</b> — سورة الفاتحة مع تتبّع الآية وأدوات التفسير ومظهر الصفحة</sub><br>
+  <sub><b>المكتبة</b> — ٢٩ قسمًا في ٦ مجموعات مع بحث داخلي</sub><br>
+  <sub><b>أنا</b> — الإعدادات والنسخ الاحتياطي والمطوّر والحقوق</sub>
+</p>
+
+### الوضع الداكن
+
+<p align="center">
+  <img src="docs/shots/dark-home.png" width="31%" alt="الرئيسية بالوضع الداكن">
+  <img src="docs/shots/dark-prayers.png" width="31%" alt="الصلاة بالوضع الداكن">
+  <img src="docs/shots/dark-quran.png" width="31%" alt="القرآن بالوضع الداكن">
+</p>
+<p align="center">
+  <sub><b>الرئيسية</b> — نفس التخطيط على خلفية داكنة، وكارت الترحيب والقوس كما هما</sub><br>
+  <sub><b>الصلاة</b> — بلاطة الصلاة التالية وحدها ذهبية، والباقي داكن</sub><br>
+  <sub><b>القرآن</b> — نفس الكروت والأزرار بالثيم الداكن</sub>
 </p>
 
 <p align="center">
-  <img src="docs/shots/asma.jpg" width="31%" alt="أسماء الله الحسنى">
-  <img src="docs/shots/settings.jpg" width="31%" alt="الإعدادات">
+  <img src="docs/shots/dark-reader.png" width="31%" alt="قارئ المصحف بالوضع الداكن">
+  <img src="docs/shots/dark-library.png" width="31%" alt="المكتبة بالوضع الداكن">
+  <img src="docs/shots/dark-me.png" width="31%" alt="أنا بالوضع الداكن">
 </p>
 <p align="center">
-  <sub><b>أسماء الله الحسنى</b> — ٩٩ اسمًا مع الحفظ</sub> &nbsp;&nbsp;
-  <sub><b>الإعدادات</b> — المظهر والقفل والنسخ الاحتياطي</sub>
+  <sub><b>قارئ المصحف</b> — صفحة المصحف نفسها داكنة بنص فاتح وإطار ذهبي</sub><br>
+  <sub><b>المكتبة</b> — نفس الأقسام بأيقونات ذهبية على خلفية داكنة</sub><br>
+  <sub><b>أنا</b> — نفس البلاطات الثلاث</sub>
 </p>
 
 ## ما في التطبيق
@@ -81,6 +108,10 @@
 
 للملاحظات والمشاكل: [Issues](https://github.com/alsaer-app/alsaer-updates/issues).
 
+## الحقوق
+
+© ٢٠٢٦ السائر إلى الله — جميع الحقوق محفوظة. التطبيق مجاني، صدقة، غير تجاري، بلا إعلانات ولا تتبع.
+
 </div>
 
 ---
@@ -94,3 +125,4 @@
 - **Not on Google Play.** Install the APK directly: download it, open it, and allow installs from your browser or file manager when Android asks.
 - **Privacy:** [policy](https://alsaer-app.github.io/alsaer-updates/privacy.html) — no server, no tracking, data stays on your device.
 - **Feedback:** [Issues](https://github.com/alsaer-app/alsaer-updates/issues).
+- **Copyright:** © 2026 Alsaer (السائر إلى الله). All rights reserved. The app is free, a charity, non-commercial.
