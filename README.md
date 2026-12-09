@@ -37,6 +37,27 @@
 
 لو عندك نسخة أقدم مثبّتة، التحديث بيتثبّت فوقها بنفس التوقيع وبياناتك بتفضل في مكانها.
 
+## التحقق من الملف والتوقيع
+
+الملف اللي بتنزّله لازم يطابق بصمتين: بصمة الملف نفسه، وبصمة شهادة التوقيع اللي وقّعته. الاتنين مش سريين — هما جوه كل نسخة من التطبيق أصلًا، ونشرهم هو اللي بيخلّي التحقق ممكن.
+
+- بصمة الملف (SHA-256): `4b06d0d4971bdecd24cb2d7551019571f6552ff045218aa7568e5e7dcd0a8855`
+- شهادة التوقيع — SHA-256: `647b477f5e19a79ec542b70d12476a166f3bf262ae7b5c2b1602bcc58a1c85e0`
+- شهادة التوقيع — SHA-1: `093b2963f1a7b3def4a6300a47a72f8f02110860`
+
+خطوات التحقق:
+
+1. نزّل الملف `Alsaer-v2.0.9.apk` من [صفحة الإصدارات](https://github.com/alsaer-app/alsaer-updates/releases/latest).
+2. احسب بصمة الملف وقارنها بالبصمة اللي فوق:
+   - ويندوز (PowerShell): `Get-FileHash .\Alsaer-v2.0.9.apk -Algorithm SHA256`
+   - ماك أو لينكس: `sha256sum Alsaer-v2.0.9.apk`
+   - أندرويد: من Termux `sha256sum Alsaer-v2.0.9.apk`، أو أي مدير ملفات بيعرض SHA-256 للملف.
+3. تأكد إن الشهادة اللي وقّعت الملف هي شهادة الإصدار الرسمي:
+   - على الكمبيوتر: `apksigner verify --print-certs Alsaer-v2.0.9.apk` (من Android SDK build-tools)، والسطر `Signer #1 certificate SHA-256 digest` لازم يساوي بصمة الشهادة فوق.
+   - على الهاتف: أي أداة بتعرض توقيع الحزمة (Signer SHA-256) هتطلع نفس البصمة.
+
+ولو حبيت تتأكد بالتجربة: أندرويد نفسه بيرفض تثبيت أي تحديث موقّع بمفتاح مختلف عن النسخة المثبّتة، فأي ملف مش من عندنا مش هيثبت فوق التطبيق.
+
 ## لقطات من التطبيق
 
 الصور من إصدار 2.0.9، بمقاس شاشة 412×915، بلا أي تعديل.
@@ -125,4 +146,19 @@
 - **Not on Google Play.** Install the APK directly: download it, open it, and allow installs from your browser or file manager when Android asks.
 - **Privacy:** [policy](https://alsaer-app.github.io/alsaer-updates/privacy.html) — no server, no tracking, data stays on your device.
 - **Feedback:** [Issues](https://github.com/alsaer-app/alsaer-updates/issues).
+
+## Verifying the download
+
+Two fingerprints must match: the file itself, and the certificate that signed it. Both are public — they ship inside every copy of the app.
+
+- File SHA-256: `4b06d0d4971bdecd24cb2d7551019571f6552ff045218aa7568e5e7dcd0a8855`
+- Signing certificate SHA-256: `647b477f5e19a79ec542b70d12476a166f3bf262ae7b5c2b1602bcc58a1c85e0`
+- Signing certificate SHA-1: `093b2963f1a7b3def4a6300a47a72f8f02110860`
+
+1. Download `Alsaer-v2.0.9.apk` from the [releases page](https://github.com/alsaer-app/alsaer-updates/releases/latest).
+2. Check the file hash: `sha256sum Alsaer-v2.0.9.apk` (macOS/Linux), `Get-FileHash .\Alsaer-v2.0.9.apk -Algorithm SHA256` (Windows PowerShell), or `sha256sum` in Termux on Android. It must match the file SHA-256 above.
+3. Check the signing certificate: `apksigner verify --print-certs Alsaer-v2.0.9.apk` (Android SDK build-tools). The `Signer #1 certificate SHA-256 digest` line must match the certificate SHA-256 above.
+
+Android refuses to install an update signed with a different key, so a file signed with another key cannot replace the official app.
+
 - **Copyright:** © 2026 Alsaer (السائر إلى الله). All rights reserved. The app is free, a charity, non-commercial.

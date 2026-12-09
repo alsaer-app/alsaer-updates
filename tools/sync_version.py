@@ -53,14 +53,14 @@ def sync_readme(text, version, code, size_fmt, sha, apk):
         ("رابط التحميل العربي", r"تحميل Alsaer-v[0-9.]+\.apk", "تحميل %s" % apk, 1),
         ("الحجم", r"- الحجم: [\d,]+ بايت", "- الحجم: %s بايت" % size_fmt, 1),
         ("الهاش", r"- SHA-256: `[0-9a-f]{64}`", "- SHA-256: `%s`" % sha, 1),
-        ("خطوة التثبيت", r"`Alsaer-v[0-9.]+\.apk`", "`%s`" % apk, 1),
+        ("اسم الملف في النص والأوامر", r"Alsaer-v[0-9.]+\.apk", apk, 99),
         ("نسخة إنجليزية", r"\(version [0-9.]+, [\d,]+ bytes, SHA-256 `[0-9a-f]{64}`\)",
          "(version %s, %s bytes, SHA-256 `%s`)" % (version, size_fmt, sha), 1),
     ]
     for label, pat, rep, want in subs:
         text, n = re.subn(pat, rep, text)
-        if n != want:
-            sys.exit("sync_version: لقيت %d موضع لـ«%s» في README بدل %d — راجع نص README" % (n, label, want))
+        if n < 1 or n > want:
+            sys.exit("sync_version: لقيت %d موضع لـ«%s» في README (المتوقّع 1..%d) — راجع نص README" % (n, label, want))
     return text
 
 
@@ -68,8 +68,9 @@ def sync_site(text, version, code, size_fmt, sha, apk):
     for name, val in (("VER", version), ("CODE", str(code)), ("SIZE", size_fmt), ("SHA", sha), ("APK", apk)):
         pat = r"<!--%s-->.*?<!--/%s-->" % (name, name)
         text, n = re.subn(pat, "<!--%s-->%s<!--/%s-->" % (name, val, name), text, flags=re.S)
-        if n != 1:
-            sys.exit("sync_version: لقيت %d علامة %s في index.html بدل 1" % (n, name))
+        need = 99  # بعض العلامات بتتكرر (بصمة الملف واسم الملف في أوامر التحقق)
+        if n < 1 or n > need:
+            sys.exit("sync_version: لقيت %d علامة %s في index.html (المتوقّع 1..%d)" % (n, name, need))
     return text
 
 

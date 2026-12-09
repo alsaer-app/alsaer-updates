@@ -18,6 +18,18 @@ SHA-256: <code><!--SHA-->4b06d0d4971bdecd24cb2d7551019571f6552ff045218aa7568e5e7
 </div>
 
 <div class="box">
+<h2>التحقق من الملف والتوقيع</h2>
+<p>بصمة الملف (SHA-256):<br><code><!--SHA-->4b06d0d4971bdecd24cb2d7551019571f6552ff045218aa7568e5e7dcd0a8855<!--/SHA--></code></p>
+<p>بصمة شهادة التوقيع — SHA-256:<br><code>647b477f5e19a79ec542b70d12476a166f3bf262ae7b5c2b1602bcc58a1c85e0</code><br>SHA-1: <code>093b2963f1a7b3def4a6300a47a72f8f02110860</code></p>
+<p>بعد التنزيل قارن بصمة الملف:<br>
+<code>sha256sum <!--APK-->Alsaer-v2.0.9.apk<!--/APK--></code> (ماك أو لينكس أو Termux)<br>
+<code>Get-FileHash .\<!--APK-->Alsaer-v2.0.9.apk<!--/APK--> -Algorithm SHA256</code> (ويندوز PowerShell)</p>
+<p>ثم تأكد من الشهادة:<br>
+<code>apksigner verify --print-certs <!--APK-->Alsaer-v2.0.9.apk<!--/APK--></code><br>
+والسطر <code>Signer #1 certificate SHA-256 digest</code> لازم يساوي بصمة الشهادة فوق. وأندرويد نفسه بيرفض تثبيت أي تحديث موقّع بمفتاح مختلف عن النسخة المثبّتة.</p>
+</div>
+
+<div class="box">
 <h2>طريقة التثبيت</h2>
 <ol>
 <li>اضغط زر التحميل لتنزيل ملف APK من صفحة الإصدارات.</li>
